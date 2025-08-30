@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Administrativo</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" role="navigation" aria-label="Menú lateral">
+            <h2 class="logo">Roncancio App</h2>
+            <nav>
+                <ul>
+                    <li><a href="#">📊 Panel</a></li>
+                    <li><a href="#">🛒 Ventas</a></li>
+                    <li><a href="#">📦 Inventario</a></li>
+                    <li><a href="#">👤 Usuarios</a></li>
+                    <li><a href="#">⚙ Configuración</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Header -->
+        <header class="header" role="banner">
+            <h1>Dashboard</h1>
+            <input type="search" placeholder="Buscar..." aria-label="Buscar en dashboard">
+            <button aria-label="Notificaciones">🔔</button>
+            <button aria-label="Perfil de usuario">👤</button>
+        </header>
+
+        <!-- Main -->
+        <main class="main" role="main">
+
+            <!-- Tarjetas -->
+            <section class="cards">
+                <article class="card">
+                    <h3>Ventas</h3>
+                    <p>$ 12,450</p>
+                </article>
+                <article class="card">
+                    <h3>Usuarios</h3>
+                    <p>1,240</p>
+                </article>
+                <article class="card">
+                    <h3>Inventario</h3>
+                    <p>320 items</p>
+                </article>
+            </section>
+
+            <!-- Tabla -->
+            <section class="table-section">
+                <h2>Últimas ventas</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cliente</th>
+                            <th>Monto</th>
+                            <th>Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Zapatos</td>
+                            <td>Jaider</td>
+                            <td>$80</td>
+                            <td>29/08/2025</td>
+                        </tr>
+                        <tr>
+                            <td>Camisa</td>
+                            <td>Javier</td>
+                            <td>$40</td>
+                            <td>28/08/2025</td>
+                        </tr>
+                        <tr>
+                            <td>Gorra</td>
+                            <td>Roncancio</td>
+                            <td>$15</td>
+                            <td>27/08/2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer" role="contentinfo">
+            <p>2025 Jaider Roncancio App.</p>
+        </footer>
+
+    </div>
+</body>
+
+</html>
